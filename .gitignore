@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings (machine-specific)
+.vscode/
+
+# Jupyter / Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Windows
+desktop.ini
+Thumbs.db
