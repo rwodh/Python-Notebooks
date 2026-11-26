@@ -6,6 +6,7 @@ seaborn
 networkx
 scikit-learn
 pygam
+mlxtend
 opencv-python
 pillow
 scikit-image
